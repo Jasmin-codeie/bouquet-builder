@@ -1,3 +1,5 @@
+Жасмин, здравствуйте. Мы с вами как-то добрались до дома холодной зимней ночью вместе. Извините за вторжение. Мы можем перейти в более удобное место для разговора?
+С Уважением, Адилет Чыныбаев.
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
